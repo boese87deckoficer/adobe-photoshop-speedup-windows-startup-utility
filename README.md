@@ -1,0 +1,1 @@
+# adobe-photoshop-speedup-windows-startup-utility
